@@ -2,6 +2,11 @@
 
 ## 2.2.0
 
+* `Versions`:
+  * `Dokka`: `2.2.0` -> `2.3.0`
+  * `io.github.ben-manes.versions`: `0.64.0` -> `0.67.0`
+  * `Kotlin`: `2.4.20` -> `2.4.21`
+
 ## 2.1.0
 
 * `Versions`:
