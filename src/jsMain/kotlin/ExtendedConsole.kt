@@ -19,7 +19,7 @@ external interface ExtendedConsole : Console {
      *
      * @param o Objects to output
      */
-    fun debug(vararg o: Any?)
+    override fun debug(vararg o: Any?)
 
     /**
      * Writes an error message to the console if the assertion is false
@@ -39,7 +39,7 @@ external interface ExtendedConsole : Console {
  *
  * @param args Objects to output
  */
-fun Console.debug(vararg args: Any?) = unsafeCast<ExtendedConsole>().debug(*args)
+fun Console.debug(vararg args: Any?) = this.debug(*args)
 
 /**
  * Extension function to write an error message if assertion fails
