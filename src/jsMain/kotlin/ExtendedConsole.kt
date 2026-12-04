@@ -31,17 +31,6 @@ external interface ExtendedConsole : Console {
 }
 
 /**
- * Extension function to output debug messages to the console
- *
- * Maps to the browser's `console.debug()` method.
- *
- * [MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/console/debug_static)
- *
- * @param args Objects to output
- */
-fun Console.debug(vararg args: Any?) = this.debug(*args)
-
-/**
  * Extension function to write an error message if assertion fails
  *
  * Maps to the browser's `console.assert()` method.

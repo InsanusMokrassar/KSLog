@@ -2,6 +2,7 @@
 
 ## 3.0.0
 
+* Removed the `Console.debug` extension for Kotlin/JS. Kotlin 2.5.0 provides `debug` as a member of `Console`.
 * `Versions`:
   * `Kotlin`: `2.4.21` -> `2.5.0`
 
