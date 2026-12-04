@@ -73,7 +73,7 @@ kotlin {
     linuxArm64()
     linuxArm32Hfp()
     linuxX64()
-    wasm {
+    wasmJs {
         browser()
         nodejs()
         d8()
